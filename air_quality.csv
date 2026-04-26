@@ -1,0 +1,4 @@
+timestamp,pm25,pm10,aqi,category
+10:00,45.0,80.0,59,Moderate
+11:00,120.0,150.0,132,Poor
+12:00,250.0,300.0,270,Very Poor
